@@ -1,5 +1,8 @@
 <div align="center">
 
+![Swiggy Dashboard Banner](assets/banner.png)
+
+
 # 🛵 Swiggy Sales Intelligence Dashboard
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FC8019&center=true&vCenter=true&width=600&lines=Power+BI+%7C+Data+Analytics+%7C+Business+Intelligence;India+Sales+%26+Revenue+Dashboard;Real+Data+%7C+Real+Insights+%7C+Real+Impact" alt="Typing SVG" />
