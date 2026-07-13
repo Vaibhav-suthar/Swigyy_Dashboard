@@ -1,18 +1,16 @@
 <div align="center">
 
-![Swiggy Dashboard Banner](assets/banner.png)
-
 
 # 🛵 Swiggy Sales Intelligence Dashboard
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FC8019&center=true&vCenter=true&width=600&lines=Power+BI+%7C+Data+Analytics+%7C+Business+Intelligence;India+Sales+%26+Revenue+Dashboard;Real+Data+%7C+Real+Insights+%7C+Real+Impact" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FC8019&center=true&vCenter=true&width=900&lines=Power+BI+%7C+Data+Analytics+%7C+Business+Intelligence;India+Sales+%26+Revenue+Dashboard;Real+Data+%7C+Real+Insights+%7C+Real+Impact" alt="Typing SVG" />
 
 <br/>
 
-[![   Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Data Analytics](https://img.shields.io/badge/Data%20Analytics-FC8019?style=for-the-badge&logo=databricks&logoColor=white)](#)
-[![CSV](https://img.shields.io/badge/Dataset-100K%2B%20Orders-0D1117?style=for-the-badge&logo=files&logoColor=FC8019)](#)
-[![GeoJSON](https://img.shields.io/badge/GeoSpatial-India%20Map-2D9CDB?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Dataset](https://img.shields.io/badge/Dataset-256K%2B%20Orders-0D1117?style=for-the-badge&logo=files&logoColor=FC8019)](#)
+[![GeoSpatial](https://img.shields.io/badge/GeoSpatial-India%20Map-2D9CDB?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 [![Status](https://img.shields.io/badge/Status-Live%20%26%20Published-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)](#)
 
 <br/>
