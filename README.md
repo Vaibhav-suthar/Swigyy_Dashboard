@@ -40,11 +40,11 @@
 
 | 📌 Metric | 📊 Value |
 |-----------|----------|
-| 🧾 Total Orders Analyzed | **1,00,000+** |
-| 💰 Total Revenue Generated | **₹ 4.2 Crore+** |
-| 🏙️ Cities Covered | **35+ Cities** |
-| 🗺️ States Covered | **15+ States** |
-| ⭐ Average Customer Rating | **4.2 / 5.0** |
+| 🧾 Total Orders Analyzed | **2,56,000+** |
+| 💰 Total Sales Generated | **₹ 69.16 Million** |
+| 💳 Avg Order Value | **₹ 270.05** |
+| ⭐ Average Customer Rating | **4.24 / 5.0** |
+| 🏅 Total Rating Count | **6 Million+** |
 | 🍽️ Cuisine Categories | **10+ Types** |
 
 </div>
