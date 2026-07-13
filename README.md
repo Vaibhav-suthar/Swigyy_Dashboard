@@ -9,7 +9,7 @@
 
 <br/>
 
-[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![   Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Data Analytics](https://img.shields.io/badge/Data%20Analytics-FC8019?style=for-the-badge&logo=databricks&logoColor=white)](#)
 [![CSV](https://img.shields.io/badge/Dataset-100K%2B%20Orders-0D1117?style=for-the-badge&logo=files&logoColor=FC8019)](#)
 [![GeoJSON](https://img.shields.io/badge/GeoSpatial-India%20Map-2D9CDB?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
@@ -27,7 +27,7 @@
 ## 🖼️ Dashboard Preview
 
 <div align="center">
-<img src="assets/dashboard_preview.png" alt="Swiggy Power BI Dashboard" width="100%" style="border-radius: 12px; box-shadow: 0 8px 32px rgba(252,128,25,0.3);"/>
+<img src="screenshots/dashboard.png" alt="Swiggy Power BI Dashboard" width="100%" style="border-radius: 12px; box-shadow: 0 8px 32px rgba(252,128,25,0.3);"/>
 </div>
 
 <br/>
