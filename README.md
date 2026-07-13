@@ -66,16 +66,14 @@
 
 ## 🗺️ Project Structure
 
-```bash
-📁 Swigyy_Dashboard/
-│
-├── 📊 swegyyy.pbix                        # Power BI Dashboard File
-├── 📋 swiggy_sales_dashboard_data.csv     # Dataset (100K+ orders)
-├── 🗺️  india.geojson                      # India State Map (GeoJSON)
-├── 📄 state.json                          # State-level mapping config
-├── 🖼️  assets/
-│   └── dashboard_preview.png             # Dashboard Screenshot
-└── 📝 README.md
+```
+swiggy-sales-dashboard/
+├── README.md
+├── Swiggy_Dashboard.pbix
+├── dataset/
+│   └── swiggy_data.csv
+└── screenshots/
+    └── dashboard.png
 ```
 
 ---
